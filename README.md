@@ -1,4 +1,10 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
+
+Name: K.S.TAMILARASAN
+
+Reg no: 212223100056
+
+DATE:03:12:2026
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
@@ -34,15 +40,3 @@ actions = {
     'move_A_to_B': {'precondition': {'A': 'Table', 'B': 'Table'}, 'effect': {'A': 'B'}},
     'move_B_to_C': {'precondition': {'A': 'B', 'B': 'Table', 'C': 'Table'}, 'effect': {'B': 'C'}},
     'move_C_to_Table': {'precondition': {'A': 'B', 'B': 'C', 'C': 'C'}, 'effect': {'C': 'Table'}}
-}
-
-plan = find_plan(initial_state, goal_state, actions)
-print(plan)
-```
-# Output:
-```
-['move_A_to_B', 'move_B_to_C']
-```
-
-# Please Prepare Solution or Definition For the method find_plan(initial_state, goal_state, actions)
-<h3>You Can use any of the searching Strategies for planning and executing a sequence of actions.<br> You can also look in to the Code given in the Repository.</h3>
